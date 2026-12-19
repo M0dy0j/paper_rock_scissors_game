@@ -1,11 +1,11 @@
 import 'dart:math';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../utilis/game.dart';
 import '../widgets/button.dart';
 import 'main_screen.dart';
 
 class GameScreen extends StatefulWidget {
-  GameScreen(this.gameChoice, {Key? key}) : super(key: key);
+  GameScreen(this.gameChoice, {super.key});
   GameChoice gameChoice;
   @override
   _GameScreenState createState() => _GameScreenState();
@@ -14,7 +14,7 @@ class GameScreen extends StatefulWidget {
 class _GameScreenState extends State<GameScreen> {
   /* Generating random choice */
   String? randomChoice() {
-    Random random = new Random();
+    Random random = Random();
     int robotChoiceIndex = random.nextInt(3);
     return Game.choices[robotChoiceIndex];
   }
@@ -35,16 +35,16 @@ class _GameScreenState extends State<GameScreen> {
         break;
       default:
     }
-    String? player_choice;
+    String? playerChoice;
     switch (widget.gameChoice.type) {
       case "Rock":
-        player_choice = "assets/rock_btn.png";
+        playerChoice = "assets/rock_btn.png";
         break;
       case "Paper":
-        player_choice = "assets/paper_btn.png";
+        playerChoice = "assets/paper_btn.png";
         break;
       case "Scisors":
-        player_choice = "assets/scisor_btn.png";
+        playerChoice = "assets/scisor_btn.png";
         break;
       default:
     }
@@ -100,7 +100,7 @@ class _GameScreenState extends State<GameScreen> {
                   children: [
                     Hero(
                       tag: "${widget.gameChoice.type}",
-                      child: gameBtn(() {}, player_choice!, btnWidth - 20),
+                      child: gameBtn(() {}, playerChoice!, btnWidth - 20),
                     ),
                     Text(
                       "VS",
@@ -122,7 +122,7 @@ class _GameScreenState extends State<GameScreen> {
             SizedBox(
               height: 30.0,
             ),
-            Container(
+            SizedBox(
               width: double.infinity,
               child: RawMaterialButton(
                 padding: EdgeInsets.all(24.0),
@@ -147,7 +147,7 @@ class _GameScreenState extends State<GameScreen> {
             SizedBox(
               height: 20.0,
             ),
-            Container(
+            SizedBox(
               width: double.infinity,
               child: RawMaterialButton(
                 padding: EdgeInsets.all(24.0),

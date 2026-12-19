@@ -1,16 +1,27 @@
-# ass2
+# Rock Paper Scissors
 
-A new Flutter project.
+A Flutter rock, paper, scissors game against the phone.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Pick your hand, the app picks a random one
+- Results screen with the winner
+- Game logic kept separate in `lib/utilis/game.dart`
 
-A few resources to get you started if this is your first Flutter project:
+## Built with
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Flutter
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run it
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Status
+
+Updated in December 2026 to Dart 3 and Flutter 3.50 (packages upgraded, analyzer errors fixed).
+
+---
+Made by [Mohammed Abu Joma](https://github.com/M0dy0j)

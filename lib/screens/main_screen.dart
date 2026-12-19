@@ -1,10 +1,10 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../utilis/game.dart';
 import '../widgets/button.dart';
 import 'results_screen.dart';
 
 class MainScreen extends StatefulWidget {
-  const MainScreen({Key? key}) : super(key: key);
+  const MainScreen({super.key});
 
   @override
   _MainScreenState createState() => _MainScreenState();
@@ -55,7 +55,7 @@ class _MainScreenState extends State<MainScreen> {
             ),
 
             /* Setting the Game play pad */
-            Container(
+            SizedBox(
               width: double.infinity,
               height: MediaQuery.of(context).size.height / 2,
               child: Center(
@@ -122,7 +122,7 @@ class _MainScreenState extends State<MainScreen> {
                 ),
               ),
             ),
-            Container(
+            SizedBox(
               width: double.infinity,
               child: RawMaterialButton(
                 padding: EdgeInsets.all(24.0),
